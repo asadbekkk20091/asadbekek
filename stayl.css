@@ -1,0 +1,226 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.jek{
+    margin-left: 100px;
+}
+
+
+.logo button{
+margin-left: 1000px;
+color: #ffffff;
+background-color: #13183F;
+width: 120px;
+height: 33px;
+border:solid 3px #13183F;
+border-radius: 15px;
+}
+
+.logo img{
+    margin-top: 10px;
+}
+
+.ll{
+    margin-left: 692px;
+}
+.box img{
+    margin: -51px;
+}
+
+.jek h1{
+  color:#13183F;
+  font-size: 60px;
+}
+
+.jek p{
+  color: #807878;
+}
+
+.jek button{
+  color: #ffffff;
+background-color: #d628cd;
+width: 120px;
+height: 33px;
+border:solid 3px #d628cd;
+border-radius: 15px;
+}
+
+.box .jek{
+   margin-top: -450px;
+}
+
+.veb{
+    width: 250px;
+    height: 240px;
+   
+    border-radius: 6px;
+    border:solid 3px rgb(214, 77, 152)
+    
+    
+}
+
+.veb{
+    background-color: #d628cd;
+}
+
+.veb h1{
+    color: #fffdfd;
+}
+
+.rf{
+     width: 250px;
+    height: 230px;
+    background-color: #ffffff;
+    border-radius: 6px;
+    margin-left: 500px;
+    border:solid 3px rgb(248, 243, 246)
+    
+    
+
+}
+
+.jel{
+    margin-top: -240px;
+}
+
+.jel h2{
+ color: #f75858;
+}
+
+
+
+
+.tel{
+     width: 250px;
+    height: 230px;
+    background-color: #ffffff;
+    border-radius: 6px;
+    margin-left: 900px;
+    border:solid 3px rgb(248, 243, 246)
+    
+    
+
+}
+
+.ene{
+    margin-top: -233px;
+}
+
+.ene h2{
+ color: #f75858;
+}
+
+.nok{
+    margin-left: 100px;
+}
+
+
+
+.xcx{
+     width: 250px;
+    height: 230px;
+    background-color: #ffffff;
+    border-radius: 6px;
+   
+    border:solid 3px rgb(248, 243, 246)
+    
+    
+
+}
+
+.xex{
+margin-left: 100px;
+}
+
+.xex h2{
+ color: #f75858;
+}
+
+
+
+
+
+
+.fef{
+     width: 250px;
+    height: 230px;
+    background-color: #ffffff;
+    border-radius: 6px;
+   
+    border:solid 3px rgb(248, 243, 246)
+    
+    
+
+}
+
+.fef{
+margin-left: 500px;
+margin-top: -230px;
+}
+
+.fef h2{
+ color: #f75858;
+}
+
+
+
+
+
+.kkk{
+     width: 250px;
+    height: 230px;
+    background-color: #ffffff;
+    border-radius: 6px;
+   
+    border:solid 3px rgb(248, 243, 246)
+    
+    
+
+}
+
+.kkk{
+margin-left: 900px;
+margin-top: -230px;
+}
+
+.kkk h2{
+ color: #f75858;
+}
+
+
+
+
+
+
+.contenr{
+    width: 1350px;
+    height: 70px;
+   background-color: #13183F;
+}
+
+.mmm button{
+  color: #ffffff;
+background-color: #d628cd;
+width: 120px;
+height: 33px;
+border:solid 3px #d628cd;
+border-radius: 15px;
+}
+
+.mmm button{
+    margin-left: 900px;
+
+}
+
+
+.boxxx img{
+    margin-top: 20px;
+}
+
+
+.kel{
+    margin-top: -26px;
+}
